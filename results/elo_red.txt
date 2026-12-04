@@ -1,0 +1,40 @@
+32 partidas de la IA (red) contra Stockfish [1320, 1500] con 8 procesos...
+  vs 1320 partida  3 (blancas): gana
+  vs 1320 partida  8 (negras): pierde
+  vs 1320 partida  4 (negras): pierde
+  vs 1320 partida  6 (negras): pierde
+  vs 1320 partida  2 (negras): gana
+  vs 1320 partida  5 (blancas): pierde
+  vs 1320 partida 11 (blancas): pierde
+  vs 1320 partida 10 (negras): pierde
+  vs 1320 partida  7 (blancas): tablas
+  vs 1320 partida  1 (blancas): pierde
+  vs 1320 partida 13 (blancas): pierde
+  vs 1320 partida  9 (blancas): gana
+  vs 1320 partida 15 (blancas): pierde
+  vs 1500 partida  2 (negras): pierde
+  vs 1320 partida 14 (negras): pierde
+  vs 1320 partida 16 (negras): pierde
+  vs 1500 partida  4 (negras): pierde
+  vs 1500 partida  1 (blancas): tablas
+  vs 1500 partida  7 (blancas): pierde
+  vs 1500 partida  8 (negras): pierde
+  vs 1500 partida  3 (blancas): tablas
+  vs 1500 partida  6 (negras): pierde
+  vs 1500 partida  9 (blancas): pierde
+  vs 1500 partida 11 (blancas): pierde
+  vs 1320 partida 12 (negras): pierde
+  vs 1500 partida 13 (blancas): pierde
+  vs 1500 partida  5 (blancas): pierde
+  vs 1500 partida 16 (negras): pierde
+  vs 1500 partida 10 (negras): pierde
+  vs 1500 partida 12 (negras): pierde
+  vs 1500 partida 15 (blancas): pierde
+  vs 1500 partida 14 (negras): pierde
+
+Resultados (5.4 min):
+  vs Stockfish 1320: 3 victorias, 1 tablas, 12 derrotas  (22%)
+  vs Stockfish 1500: 0 victorias, 2 tablas, 14 derrotas  (6%)
+
+Rendimiento Elo estimado: ~1079
+Partidas guardadas en results\red_vs_stockfish.pgn

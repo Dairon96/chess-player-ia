@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# Stockfish es un programa externo (~80 MB): ver README
+engines/
+# Archivos temporales de PowerPoint y versiones antiguas de la presentación
+~$*
+*.pptx

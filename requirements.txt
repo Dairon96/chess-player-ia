@@ -1,0 +1,6 @@
+chess>=1.10
+numpy
+torch
+pygame
+matplotlib
+zstandard   # opcional: leer .pgn.zst de Lichess

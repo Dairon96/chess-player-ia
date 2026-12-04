@@ -1,0 +1,40 @@
+32 partidas de la IA (clasico) contra Stockfish [1320, 1500] con 8 procesos...
+  vs 1320 partida  2 (negras): gana
+  vs 1320 partida  8 (negras): pierde
+  vs 1320 partida  4 (negras): gana
+  vs 1320 partida  6 (negras): gana
+  vs 1320 partida  5 (blancas): gana
+  vs 1320 partida  1 (blancas): gana
+  vs 1320 partida  7 (blancas): pierde
+  vs 1320 partida  3 (blancas): gana
+  vs 1320 partida 10 (negras): gana
+  vs 1320 partida 11 (blancas): gana
+  vs 1320 partida 13 (blancas): tablas
+  vs 1320 partida 15 (blancas): gana
+  vs 1500 partida  1 (blancas): gana
+  vs 1500 partida  2 (negras): pierde
+  vs 1320 partida 16 (negras): gana
+  vs 1320 partida  9 (blancas): gana
+  vs 1320 partida 12 (negras): pierde
+  vs 1320 partida 14 (negras): gana
+  vs 1500 partida  3 (blancas): pierde
+  vs 1500 partida  4 (negras): gana
+  vs 1500 partida  7 (blancas): gana
+  vs 1500 partida 11 (blancas): gana
+  vs 1500 partida  8 (negras): gana
+  vs 1500 partida  5 (blancas): gana
+  vs 1500 partida 10 (negras): gana
+  vs 1500 partida  9 (blancas): pierde
+  vs 1500 partida 12 (negras): pierde
+  vs 1500 partida 13 (blancas): gana
+  vs 1500 partida  6 (negras): tablas
+  vs 1500 partida 14 (negras): pierde
+  vs 1500 partida 15 (blancas): gana
+  vs 1500 partida 16 (negras): pierde
+
+Resultados (3.5 min):
+  vs Stockfish 1320: 12 victorias, 1 tablas, 3 derrotas  (78%)
+  vs Stockfish 1500: 9 victorias, 1 tablas, 6 derrotas  (59%)
+
+Rendimiento Elo estimado: ~1556
+Partidas guardadas en results\clasico_vs_stockfish.pgn

@@ -1,0 +1,62 @@
+  partida 10/400  ->  816 posiciones
+  partida 20/400  ->  1693 posiciones
+  partida 30/400  ->  2688 posiciones
+  partida 40/400  ->  3635 posiciones
+  partida 50/400  ->  4464 posiciones
+  partida 60/400  ->  5497 posiciones
+  partida 70/400  ->  6649 posiciones
+  partida 80/400  ->  7631 posiciones
+  partida 90/400  ->  8542 posiciones
+  partida 100/400  ->  9469 posiciones
+  partida 110/400  ->  10233 posiciones
+  partida 120/400  ->  11185 posiciones
+  partida 130/400  ->  12530 posiciones
+  partida 140/400  ->  13488 posiciones
+  partida 150/400  ->  14538 posiciones
+  partida 160/400  ->  15365 posiciones
+  partida 170/400  ->  16483 posiciones
+  partida 180/400  ->  17464 posiciones
+  partida 190/400  ->  18285 posiciones
+  partida 200/400  ->  19203 posiciones
+  partida 210/400  ->  19865 posiciones
+  partida 220/400  ->  20724 posiciones
+  partida 230/400  ->  21988 posiciones
+  partida 240/400  ->  23028 posiciones
+  partida 250/400  ->  23901 posiciones
+  partida 260/400  ->  24991 posiciones
+  partida 270/400  ->  25866 posiciones
+  partida 280/400  ->  26961 posiciones
+  partida 290/400  ->  27993 posiciones
+  partida 300/400  ->  29078 posiciones
+  partida 310/400  ->  30238 posiciones
+  partida 320/400  ->  31136 posiciones
+  partida 330/400  ->  31922 posiciones
+  partida 340/400  ->  32832 posiciones
+  partida 350/400  ->  33952 posiciones
+  partida 360/400  ->  35150 posiciones
+  partida 370/400  ->  36200 posiciones
+  partida 380/400  ->  37018 posiciones
+  partida 390/400  ->  38060 posiciones
+  partida 400/400  ->  38935 posiciones
+Guardadas 38935 posiciones en data/selfplay2.npz  (275 s)
+data/selfplay.npz: 40176 posiciones re-etiquetadas en 53 s -> data/sf_selfplay.npz  (correlación con las notas del motor clásico: 0.93)
+data/selfplay2.npz: 38935 posiciones re-etiquetadas en 52 s -> data/sf_selfplay2.npz  (correlación con las notas del motor clásico: 0.92)
+Posiciones: 83386  (entrenamiento 75048, validación 8338)  dispositivo: cpu
+MSE de referencia (predecir la media): 0.7228
+Época   1/15  train 0.2333  val 0.1125  (4.8s)  <- guardado
+Época   2/15  train 0.0874  val 0.0932  (4.6s)  <- guardado
+Época   3/15  train 0.0653  val 0.0921  (5.0s)  <- guardado
+Época   4/15  train 0.0494  val 0.0728  (4.7s)  <- guardado
+Época   5/15  train 0.0395  val 0.0711  (5.1s)  <- guardado
+Época   6/15  train 0.0319  val 0.0680  (5.1s)  <- guardado
+Época   7/15  train 0.0271  val 0.0658  (5.2s)  <- guardado
+Época   8/15  train 0.0225  val 0.0646  (5.4s)  <- guardado
+Época   9/15  train 0.0193  val 0.0643  (5.0s)  <- guardado
+Época  10/15  train 0.0167  val 0.0622  (4.9s)  <- guardado
+Época  11/15  train 0.0149  val 0.0617  (6.3s)  <- guardado
+Época  12/15  train 0.0134  val 0.0614  (5.9s)  <- guardado
+Época  13/15  train 0.0125  val 0.0608  (6.2s)  <- guardado
+Época  14/15  train 0.0117  val 0.0606  (6.0s)  <- guardado
+Época  15/15  train 0.0115  val 0.0606  (6.2s)
+Curva de aprendizaje: models/value_net_sf_curve.png
+Mejor MSE de validación: 0.0606  ->  modelo en models/value_net_sf.pt
